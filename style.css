@@ -1,7 +1,7 @@
 :root{
-    --header: #7fffe6;
-    --panel: #c4fff5;
-    --card: #8bfde3;
+    --header: #0d00ff;
+    --panel: transparent;
+    --card: #ffffff;
     --footer: #838383;
 }
 
@@ -11,7 +11,10 @@ body{
     display: flex;
     flex-direction: column;
     font-family: Arial, Helvetica, sans-serif;
-    color: black;
+    background-image: url('shop.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
 }
 
@@ -31,7 +34,7 @@ body{
     place-items: center;
     width: 80px;
     height: 80px;
-    background: #fafafa;
+    background: #000000;
     border: 0;
     border-radius: 12px;
     font: bold 24px/1 Arial, Helvetica, sans-serif;
@@ -67,7 +70,7 @@ h1{
 }
 
 .cards{
-    max-width: 1216px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 80px 24px;
     display: grid;
@@ -81,19 +84,19 @@ h1{
     text-align: center;
     border: 1px solid #91b8b1;
     background: var(--card);
-    padding: 20px 6px 26px;
+    padding: 10px 3px 16px;
 }
 
 .card h2{
     margin: 22px 0 32px;
-    font-size: 48px;
+    font-size: 30px;
     line-height: 1.16;
     font-weight: 400;
 }
 
 .card p{
     margin: 0;
-    font-size: 36px;
+    font-size: 30px;
     line-height: 1.22;
     overflow-wrap: anywhere;
 }
